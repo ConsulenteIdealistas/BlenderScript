@@ -26,3 +26,9 @@ radial_disc('cold_corner', (-1.6, 1.34, 0.075), 1.22, COLD_STOPS)
 fan_cone('warm_air', (2.25, 1.98, 1.80), (1.45, 0.15, 0.55),
          radius=0.95, depth=2.35, stops=WARM_STOPS)
 ```
+
+## 家/家具/materials.py
+
+Procedural room/furniture materials (wood grain, fabric, wall, rug, glass,
+lamp shade, leaves): `room_palette()` returns the whole diorama palette.
+See [家/家具/README.md](家/家具/README.md).
