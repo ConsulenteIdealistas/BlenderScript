@@ -32,3 +32,18 @@ fan_cone('warm_air', (2.25, 1.98, 1.80), (1.45, 0.15, 0.55),
 Procedural room/furniture materials (wood grain, fabric, wall, rug, glass,
 lamp shade, leaves): `room_palette()` returns the whole diorama palette.
 See [家/家具/README.md](家/家具/README.md).
+
+## 大気/影/sun_shadow.py
+
+Sun light placed by azimuth and elevation angles, following the ERFA
+approach: `set_sun(azimuth_deg=..., elevation_deg=...)` creates (or
+replaces) a SUN light; `energy` and `angle_deg` (apparent size, softens
+shadow edges) are adjustable. Shadows fall in both Cycles and Eevee.
+
+## 動物
+
+Animal scripts, organised by the seven taxonomic ranks
+(kingdom / phylum / class / order / family / genus / species):
+`動物/<界>/<門>/<綱>/<目>/<科>/<属>/<種>/`.
+
+See [動物/README.md](動物/README.md).
